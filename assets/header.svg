@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamxd777</title>
+  <desc id="desc">Computer vision, machine learning and full-stack development. Dark terminal design with cyan and violet accents.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#151e35"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#62d9e8"/><stop offset="1" stop-color="#a899ff"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 H 0 V 32" fill="none" stroke="#7794c0" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="380" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="20" fill="url(#grid)"/>
+  <rect x="24" y="24" width="1152" height="332" rx="12" fill="none" stroke="#2a3854"/>
+  <path d="M24 70H1176" stroke="#2a3854"/>
+  <g fill="#586984"><circle cx="48" cy="47" r="5"/><circle cx="67" cy="47" r="5"/><circle cx="86" cy="47" r="5"/></g>
+  <text x="112" y="52" font-family="Consolas,monospace" font-size="13" fill="#94a3b8">~/Mohamxd777</text>
+  <text x="64" y="122" font-family="Consolas,monospace" font-size="14" letter-spacing="3" fill="#62d9e8">VISION / MODELS / SYSTEMS</text>
+  <text x="60" y="207" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="750" letter-spacing="-3" fill="#edf3ff">Mohamxd777<tspan fill="#62d9e8">.</tspan></text>
+  <text x="64" y="253" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#b3c2da">Computer vision · Machine learning · Full-stack development</text>
+  <rect x="64" y="290" width="286" height="3" rx="1.5" fill="url(#accent)"/>
+  <g transform="translate(940 122)" fill="none" stroke="url(#accent)" stroke-width="1.5">
+    <path d="M0 30L70 0L140 40L120 120L40 150L0 30L120 120L70 0L40 150L140 40L0 30" opacity=".65"/>
+    <circle cx="0" cy="30" r="6" fill="#0b1020"/><circle cx="70" cy="0" r="6" fill="#0b1020"/><circle cx="140" cy="40" r="6" fill="#0b1020"/><circle cx="120" cy="120" r="6" fill="#0b1020"/><circle cx="40" cy="150" r="6" fill="#0b1020"/>
+  </g>
+</svg>
