@@ -8,7 +8,7 @@
   <a href="https://www.kaggle.com/code/mohamedezzat777/sar-keras-evaluation">SAR evaluation</a>
 </p>
 
-<br />
+# Mohamxd777_Profile
 
 ### Hey, I'm Mohamed 👋
 
@@ -79,14 +79,27 @@ A commerce management foundation spanning product catalogs, purchasing, inventor
 
 <br />
 
-<details>
-<summary><b>GitHub activity</b></summary>
+### Socials
+
+[![GitHub](https://img.shields.io/badge/GitHub-131B2E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamxd777)
+[![Kaggle](https://img.shields.io/badge/Kaggle-131B2E?style=for-the-badge&logo=kaggle&logoColor=62D9E8)](https://www.kaggle.com/mohamedezzat777)
+
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=Mohamxd777&amp;background=0B1020&amp;border=23314D&amp;stroke=23314D&amp;ring=62D9E8&amp;fire=62D9E8&amp;currStreakLabel=62D9E8&amp;sideLabels=DDE6F5&amp;currStreakNum=DDE6F5&amp;sideNums=DDE6F5&amp;dates=94A3B8" alt="Mohamxd777's GitHub contribution streak" width="495" />
+### GitHub Stats
 
-<sub>Activity card provided by an external service; it may occasionally be unavailable.</sub>
-</details>
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=Mohamxd777&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=Mohamxd777&theme=dark&hide_border=false)
+
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Mohamxd777&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### Top Contributed Repositories
+
+![Top contributed repositories](https://github-contributor-stats.vercel.app/api?username=Mohamxd777&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+<sub>Stats cards update through external services and may occasionally be unavailable.</sub>
+
 
 ---
 
