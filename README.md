@@ -113,6 +113,14 @@ A Java Swing application for tracking food donations, with local persistence, va
 </p>
 
 <p align="center"><sub>Dynamic public statistics from GitHub and third-party card services; numbers may be cached. Languages reflect repository code, not skill proficiency.</sub></p>
+
+### Contribution timeline
+
+<p align="center">
+  <a href="https://github.com/Mohamxd777#js-contribution-activity"><img src="assets/contribution-animated.svg" width="100%" alt="Animated contribution heatmap — 224 contributions at capture on 12 December 2026" /></a>
+</p>
+<p align="center"><sub>Animated snapshot of the native GitHub calendar, captured 12 December 2026. Click the graph for current activity.</sub></p>
+
 <p align="center"><a href="https://github.com/Mohamxd777#js-contribution-activity"><strong>View the native GitHub contribution history</strong></a></p>
 
 ## 06 / Connect &amp; support
