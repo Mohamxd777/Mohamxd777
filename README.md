@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Mohamxd777 — Robotics, computer vision, machine learning and full-stack systems" width="100%" />
+  <img src="assets/header-animated.svg" alt="Mohamxd777 — Robotics, computer vision, machine learning and full-stack systems" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer">Featured robotics project</a> &nbsp; / &nbsp;
-  <a href="https://mnistdigitrecognizerr.streamlit.app/">Try the digit recognizer</a> &nbsp; / &nbsp;
-  <a href="https://www.kaggle.com/code/mohamedezzat777/sar-keras-evaluation">SAR evaluation</a> &nbsp; / &nbsp;
-  <a href="https://github.com/Mohamxd777?tab=repositories">All repositories</a>
+  <a href="https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer"><img alt="TRAX" src="https://img.shields.io/badge/FEATURED-TRAX-64E7ED?style=for-the-badge&amp;logo=espressif&amp;logoColor=white&amp;labelColor=111B33" /></a>
+  <a href="https://mnistdigitrecognizerr.streamlit.app/"><img alt="Live ML demo" src="https://img.shields.io/badge/LIVE-MNIST-AE9CFF?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white&amp;labelColor=111B33" /></a>
+  <a href="https://www.kaggle.com/code/mohamedezzat777/sar-keras-evaluation"><img alt="SAR research" src="https://img.shields.io/badge/RESEARCH-SAR-64E7ED?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white&amp;labelColor=111B33" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Mohamxd777?tab=repositories">Explore repositories</a> · <a href="https://www.linkedin.com/in/mohamed-ahmed-ezzat-667627322/">LinkedIn</a> · <a href="https://www.kaggle.com/mohamedezzat777">Kaggle</a>
 </p>
 
 # Hi, I'm Mohamed 👋
@@ -17,7 +19,7 @@ I build software and intelligent systems across **embedded robotics, computer vi
 - **AI & computer vision:** image classification, semantic segmentation, model benchmarking and interactive inference.
 - **Software engineering:** responsive applications, REST APIs, database design and organization-scoped workflows.
 
-## Featured project
+## 01 / Flagship project
 
 ### 🤖 TRAX — Transformable Adaptive Robotic eXplorer
 
@@ -27,7 +29,7 @@ A hybrid wheeled-and-legged robot controlled through a browser on a computer or 
 
 [**Explore TRAX**](https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer) · [Technical documentation](https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer/blob/main/TRAX_Technical_Documentation.pdf)
 
-## Selected projects
+## 02 / Selected work
 
 <table>
 <tr>
@@ -80,7 +82,7 @@ A Java Swing application for tracking food donations, with local persistence, va
 </tr>
 </table>
 
-## In development
+## 03 / Upcoming work
 
 ### Brain Tumor Detection in MRI
 
@@ -88,45 +90,38 @@ A Java Swing application for tracking food donations, with local persistence, va
 
 [Project plan](https://github.com/Mohamxd777/brain-tumor-detection)
 
-## Technology stack
+## 04 / Technology stack
 
-<p>
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-131B2E?style=flat-square&amp;logo=cplusplus&amp;logoColor=62D9E8" />
-  <img alt="ESP32" src="https://img.shields.io/badge/ESP32-131B2E?style=flat-square&amp;logo=espressif&amp;logoColor=62D9E8" />
-  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-131B2E?style=flat-square&amp;logo=arduino&amp;logoColor=62D9E8" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-131B2E?style=flat-square&amp;logo=python&amp;logoColor=62D9E8" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-131B2E?style=flat-square&amp;logo=tensorflow&amp;logoColor=62D9E8" />
-  <img alt="Keras" src="https://img.shields.io/badge/Keras-131B2E?style=flat-square&amp;logo=keras&amp;logoColor=62D9E8" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-131B2E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=62D9E8" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-131B2E?style=flat-square&amp;logo=streamlit&amp;logoColor=62D9E8" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-131B2E?style=flat-square&amp;logo=openjdk&amp;logoColor=62D9E8" />
-  <img alt="React" src="https://img.shields.io/badge/React-131B2E?style=flat-square&amp;logo=react&amp;logoColor=62D9E8" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-131B2E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=62D9E8" />
-  <img alt="Express" src="https://img.shields.io/badge/Express-131B2E?style=flat-square&amp;logo=express&amp;logoColor=62D9E8" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-131B2E?style=flat-square&amp;logo=postgresql&amp;logoColor=62D9E8" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-131B2E?style=flat-square&amp;logo=git&amp;logoColor=62D9E8" />
+| Embedded &amp; robotics | AI &amp; data | Software engineering |
+| :--- | :--- | :--- |
+| <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111B33?style=flat-square&amp;logo=cplusplus&amp;logoColor=64E7ED" /> <img alt="ESP32" src="https://img.shields.io/badge/ESP32-111B33?style=flat-square&amp;logo=espressif&amp;logoColor=64E7ED" /> <img alt="Arduino" src="https://img.shields.io/badge/Arduino-111B33?style=flat-square&amp;logo=arduino&amp;logoColor=64E7ED" /> | <img alt="Python" src="https://img.shields.io/badge/Python-111B33?style=flat-square&amp;logo=python&amp;logoColor=64E7ED" /> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-111B33?style=flat-square&amp;logo=tensorflow&amp;logoColor=64E7ED" /> <img alt="Keras" src="https://img.shields.io/badge/Keras-111B33?style=flat-square&amp;logo=keras&amp;logoColor=64E7ED" /> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-111B33?style=flat-square&amp;logo=scikitlearn&amp;logoColor=64E7ED" /> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-111B33?style=flat-square&amp;logo=streamlit&amp;logoColor=64E7ED" /> | <img alt="Java" src="https://img.shields.io/badge/Java-111B33?style=flat-square&amp;logo=openjdk&amp;logoColor=64E7ED" /> <img alt="React" src="https://img.shields.io/badge/React-111B33?style=flat-square&amp;logo=react&amp;logoColor=64E7ED" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-111B33?style=flat-square&amp;logo=nodedotjs&amp;logoColor=64E7ED" /> <img alt="Express" src="https://img.shields.io/badge/Express-111B33?style=flat-square&amp;logo=express&amp;logoColor=64E7ED" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-111B33?style=flat-square&amp;logo=postgresql&amp;logoColor=64E7ED" /> <img alt="Git" src="https://img.shields.io/badge/Git-111B33?style=flat-square&amp;logo=git&amp;logoColor=64E7ED" /> |
+
+## 05 / GitHub activity &amp; statistics
+
+<p align="center">
+  <a href="https://github.com/Mohamxd777?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Mohamxd777?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;labelColor=111B33&amp;color=64E7ED" /></a>
+  <a href="https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer/stargazers"><img alt="TRAX stars" src="https://img.shields.io/github/stars/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer?style=for-the-badge&amp;logo=github&amp;label=TRAX%20stars&amp;labelColor=111B33&amp;color=AE9CFF" /></a>
 </p>
 
-## Socials
+<p align="center">
+  <a href="https://github.com/Mohamxd777"><img width="49%" alt="GitHub activity statistics" src="https://github-readme-stats.shion.dev/api?username=Mohamxd777&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=false&amp;theme=tokyonight&amp;bg_color=0B1020&amp;title_color=64E7ED&amp;icon_color=AE9CFF&amp;text_color=C7D5EE&amp;border_color=324268&amp;cache_seconds=1800" /></a>
+  <a href="https://github.com/Mohamxd777#js-contribution-activity"><img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Mohamxd777&amp;theme=tokyonight&amp;background=0B1020&amp;border=324268&amp;ring=64E7ED&amp;fire=AE9CFF&amp;currStreakLabel=64E7ED&amp;sideNums=C7D5EE&amp;currStreakNum=C7D5EE&amp;dates=9AABC7" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Mohamxd777?tab=repositories"><img width="49%" alt="Top languages by repository code" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mohamxd777&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;bg_color=0B1020&amp;title_color=64E7ED&amp;text_color=C7D5EE&amp;border_color=324268&amp;cache_seconds=1800" /></a>
+  <a href="https://github.com/Mohamxd777?tab=repositories"><img width="49%" alt="Top contributed repositories" src="https://github-contributor-stats.vercel.app/api?username=Mohamxd777&amp;limit=5&amp;theme=tokyonight&amp;combine_all_yearly_contributions=true" /></a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-131B2E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamxd777)
-[![Kaggle](https://img.shields.io/badge/Kaggle-131B2E?style=for-the-badge&logo=kaggle&logoColor=62D9E8)](https://www.kaggle.com/mohamedezzat777)
+<p align="center"><sub>Dynamic public statistics from GitHub and third-party card services; numbers may be cached. Languages reflect repository code, not skill proficiency.</sub></p>
+<p align="center"><a href="https://github.com/Mohamxd777#js-contribution-activity"><strong>View the native GitHub contribution history</strong></a></p>
 
-## GitHub Stats
+## 06 / Connect &amp; support
 
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=Mohamxd777&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-
-![GitHub streak](https://streak-stats.demolab.com/?user=Mohamxd777&theme=dark&hide_border=false)
-
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Mohamxd777&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### Top Contributed Repositories
-
-![Top contributed repositories](https://github-contributor-stats.vercel.app/api?username=Mohamxd777&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-<sub>Stats cards update through external services and may occasionally be unavailable.</sub>
-
-## Support my work
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-ahmed-ezzat-667627322/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111B33?style=for-the-badge&amp;logo=linkedin&amp;logoColor=64E7ED" /></a>
+  <a href="https://www.kaggle.com/mohamedezzat777"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-111B33?style=for-the-badge&amp;logo=kaggle&amp;logoColor=64E7ED" /></a>
+  <a href="https://github.com/Mohamxd777"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-111B33?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+</p>
 
 If you find a project interesting or useful, consider giving its repository a star ⭐. Feedback, suggestions and contributions are welcome where appropriate.
 
