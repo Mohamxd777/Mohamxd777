@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
 <title id="title">Mohamxd777 — Engineering intelligent systems</title>
-<desc id="desc">Animated dark cyan and violet circuit-inspired header. Robotics, AI, computer vision and full-stack software.</desc>
+<desc id="desc">Animated dark blue and ice-blue circuit-inspired header. Robotics, AI, computer vision and full-stack software.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080e20"/><stop offset="1" stop-color="#161a37"/></linearGradient>
- <linearGradient id="accent"><stop stop-color="#64e7ed"/><stop offset="1" stop-color="#ae9cff"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080e20"/><stop offset="1" stop-color="#102642"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#79b8ff"/></linearGradient>
  <radialGradient id="glow"><stop stop-color="#3d5eb5" stop-opacity=".36"/><stop offset="1" stop-color="#324a90" stop-opacity="0"/></radialGradient>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#85a4d4" stroke-opacity=".075"/></pattern>
  <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
@@ -27,18 +27,18 @@
 <rect width="1200" height="340" fill="url(#bg)"/>
 <rect width="1200" height="340" fill="url(#grid)"/>
 <ellipse cx="975" cy="165" rx="300" ry="250" fill="url(#glow)"/>
-<rect x="20" y="20" width="1160" height="300" rx="13" fill="none" stroke="#324268"/>
-<path d="M20 65H1180" stroke="#324268"/>
+<rect x="20" y="20" width="1160" height="300" rx="13" fill="none" stroke="#29496b"/>
+<path d="M20 65H1180" stroke="#29496b"/>
 <g fill="#647695"><circle cx="43" cy="43" r="4"/><circle cx="59" cy="43" r="4"/><circle cx="75" cy="43" r="4"/></g>
 <text x="98" y="48" font-family="Consolas,monospace" font-size="14" fill="#a4b3cf">~/Mohamxd777</text>
-<circle cx="1015" cy="43" r="4" fill="#64e7ed" class="pulse"/><text x="1030" y="48" font-family="Consolas,monospace" font-size="12" letter-spacing="1" fill="#b4c7e3">PORTFOLIO</text>
-<text x="62" y="114" font-family="Consolas,monospace" font-size="15" letter-spacing="3" fill="#64e7ed">BUILD  /  LEARN  /  ENGINEER</text>
-<text x="58" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="77" font-weight="700" letter-spacing="-3" fill="#f2f6ff">Mohamxd777<tspan fill="#64e7ed">.</tspan></text>
+<circle cx="1015" cy="43" r="4" fill="#58a6ff" class="pulse"/><text x="1030" y="48" font-family="Consolas,monospace" font-size="12" letter-spacing="1" fill="#b4c7e3">PORTFOLIO</text>
+<text x="62" y="114" font-family="Consolas,monospace" font-size="15" letter-spacing="3" fill="#58a6ff">BUILD  /  LEARN  /  ENGINEER</text>
+<text x="58" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="77" font-weight="700" letter-spacing="-3" fill="#f2f6ff">Mohamxd777<tspan fill="#58a6ff">.</tspan></text>
 <text x="63" y="234" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#c7d5ee">Robotics · AI &amp; computer vision · Full-stack systems</text>
 <rect x="62" y="281" width="350" height="4" rx="2" fill="#273854"/>
 <rect x="62" y="281" width="350" height="4" rx="2" fill="url(#accent)" class="bar"/>
 <text x="430" y="286" font-family="Consolas,monospace" font-size="12" fill="#a7b9d5">SYSTEMS IN MOTION</text>
-<rect x="568" y="276" width="7" height="13" rx="1" fill="#64e7ed" class="cursor"/>
+<rect x="568" y="276" width="7" height="13" rx="1" fill="#58a6ff" class="cursor"/>
 <g fill="none" stroke="#55709b" stroke-width="1.2">
  <circle cx="975" cy="170" r="114" stroke-dasharray="2 7"/>
  <circle cx="975" cy="170" r="90" stroke-opacity=".55"/>
@@ -47,20 +47,20 @@
 </g>
 <g class="orbit" fill="none" stroke="url(#accent)" stroke-width="2.3">
  <path d="M975 80 A90 90 0 0 1 1065 170 M975 260 A90 90 0 0 1 885 170" stroke-linecap="round"/>
- <circle cx="975" cy="80" r="6" fill="#64e7ed"/><circle cx="975" cy="260" r="5" fill="#ae9cff"/>
+ <circle cx="975" cy="80" r="6" fill="#58a6ff"/><circle cx="975" cy="260" r="5" fill="#79b8ff"/>
 </g>
-<g class="reverse" fill="none" stroke="#8b9df9" stroke-opacity=".8" stroke-width="1.7">
+<g class="reverse" fill="none" stroke="#79b8ff" stroke-opacity=".8" stroke-width="1.7">
  <path d="M975 56L1089 170L975 284L861 170Z" stroke-dasharray="5 12"/>
- <circle cx="1089" cy="170" r="4" fill="#ae9cff"/>
- <circle cx="861" cy="170" r="4" fill="#64e7ed"/>
+ <circle cx="1089" cy="170" r="4" fill="#79b8ff"/>
+ <circle cx="861" cy="170" r="4" fill="#58a6ff"/>
 </g>
 <g stroke="#4f769b" fill="none" stroke-width="1.7" stroke-linecap="round">
  <path d="M922 121H882L854 93H791M922 219H883L854 247H792M1028 121H1068L1101 93H1141M1028 219H1068L1101 247H1141"/>
- <path class="trace" d="M922 121H882L854 93H791M1028 219H1068L1101 247H1141" stroke="#64e7ed" stroke-width="2.5"/>
- <path class="trace" d="M922 219H883L854 247H792M1028 121H1068L1101 93H1141" stroke="#ae9cff" stroke-width="2.5"/>
+ <path class="trace" d="M922 121H882L854 93H791M1028 219H1068L1101 247H1141" stroke="#58a6ff" stroke-width="2.5"/>
+ <path class="trace" d="M922 219H883L854 247H792M1028 121H1068L1101 93H1141" stroke="#79b8ff" stroke-width="2.5"/>
 </g>
 <g fill="#0e172c" stroke="#63b7d7" stroke-width="2"><rect x="928" y="123" width="94" height="94" rx="16"/><rect x="941" y="136" width="68" height="68" rx="11" stroke-opacity=".45"/></g>
-<path d="M948 170h15l8-16 10 32 8-16h13" fill="none" stroke="#64e7ed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="pulse2"/>
-<g fill="#64e7ed" class="pulse"><circle cx="791" cy="93" r="4"/><circle cx="1141" cy="247" r="4"/></g>
-<g fill="#ae9cff" class="pulse2"><circle cx="792" cy="247" r="4"/><circle cx="1141" cy="93" r="4"/></g>
+<path d="M948 170h15l8-16 10 32 8-16h13" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="pulse2"/>
+<g fill="#58a6ff" class="pulse"><circle cx="791" cy="93" r="4"/><circle cx="1141" cy="247" r="4"/></g>
+<g fill="#79b8ff" class="pulse2"><circle cx="792" cy="247" r="4"/><circle cx="1141" cy="93" r="4"/></g>
 </g></svg>
