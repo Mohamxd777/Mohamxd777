@@ -1,13 +1,15 @@
-name: Refresh contribution timeline
+name: Refresh profile statistics and timeline
 
 on:
   schedule:
-    - cron: '23 3 * * *'
+    - cron: '23 */6 * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - scripts/update_contributions.py
+      - scripts/update_profile_cards.py
+      - scripts/test_profile_cards.py
       - .github/workflows/contributions.yml
 
 permissions:
@@ -23,17 +25,21 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
-      - name: Generate animated calendar
+      - name: Verify card calculations
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Generate profile cards and animated calendar
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE_OWNER: ${{ github.repository_owner }}
-        run: python3 scripts/update_contributions.py
+        run: |
+          python3 scripts/update_contributions.py
+          python3 scripts/update_profile_cards.py
       - name: Commit updated calendar
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/contribution-animated.svg
+          git add assets/contribution-animated.svg assets/streak.svg assets/statistics.svg assets/profile-statistics.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Refresh animated contribution calendar'
+            git commit -m 'Refresh profile statistics and contribution calendar'
             git push
           fi

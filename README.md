@@ -104,22 +104,22 @@ A Java Swing application for tracking food donations, with local persistence, va
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mohamxd777"><img width="49%" alt="GitHub activity statistics" src="https://github-readme-stats.shion.dev/api?username=Mohamxd777&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=false&amp;theme=github_dark&amp;bg_color=0B1020&amp;title_color=58a6ff&amp;icon_color=79b8ff&amp;text_color=C7D5EE&amp;border_color=29496b&amp;cache_seconds=1800" /></a>
-  <a href="https://github.com/Mohamxd777#js-contribution-activity"><img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Mohamxd777&amp;theme=github_dark&amp;background=0B1020&amp;border=29496b&amp;ring=58a6ff&amp;fire=79b8ff&amp;currStreakLabel=58a6ff&amp;sideNums=C7D5EE&amp;currStreakNum=C7D5EE&amp;dates=9AABC7" /></a>
+  <a href="https://github.com/Mohamxd777"><img width="49%" alt="GitHub activity statistics" src="assets/statistics.svg" /></a>
+  <a href="https://github.com/Mohamxd777#js-contribution-activity"><img width="49%" alt="GitHub contribution streak" src="assets/streak.svg" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/Mohamxd777?tab=repositories"><img width="49%" alt="Top languages by repository code" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mohamxd777&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;bg_color=0B1020&amp;title_color=58a6ff&amp;text_color=C7D5EE&amp;border_color=29496b&amp;cache_seconds=1800" /></a>
   <a href="https://github.com/Mohamxd777?tab=repositories"><img width="49%" alt="Top contributed repositories" src="https://github-contributor-stats.vercel.app/api?username=Mohamxd777&amp;limit=5&amp;theme=github_dark&amp;combine_all_yearly_contributions=true" /></a>
 </p>
 
-<p align="center"><sub>Dynamic public statistics from GitHub and third-party card services; numbers may be cached. Languages reflect repository code, not skill proficiency.</sub></p>
+<p align="center"><sub>Activity and streak cards are generated directly from GitHub every six hours and show their update time. Activity covers the last 12 months; streak totals cover account history. Counts follow GitHub's contribution calendar, including shared private contribution counts. Other cards use third-party services and may be cached. Languages reflect repository code, not skill proficiency.</sub></p>
 
 ### Contribution timeline
 
 <p align="center">
   <a href="https://github.com/Mohamxd777#js-contribution-activity"><img src="assets/contribution-animated.svg" width="100%" alt="Animated contribution calendar, refreshed daily from GitHub" /></a>
 </p>
-<p align="center"><sub>Automatically refreshed daily at 03:23 UTC. The graph shows its latest update time. Click for current GitHub activity.</sub></p>
+<p align="center"><sub>Automatically refreshed every six hours at 00:23, 06:23, 12:23 and 18:23 UTC. The graph shows its latest update time. Click for current GitHub activity.</sub></p>
 
 <p align="center"><a href="https://github.com/Mohamxd777#js-contribution-activity"><strong>View the native GitHub contribution history</strong></a></p>
 
