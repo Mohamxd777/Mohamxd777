@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ChainLink-Security"><img alt="ChainLink Security" src="https://img.shields.io/badge/SECURITY-ChainLink-ff5263?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=10243b" /></a>
-  <a href="https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer"><img alt="TRAX" src="https://img.shields.io/badge/FEATURED-TRAX-58a6ff?style=for-the-badge&amp;logo=espressif&amp;logoColor=white&amp;labelColor=10243b" /></a>
+  <a href="https://github.com/ChainLink-Security"><img alt="ChainLink Security" src="https://img.shields.io/badge/FEATURED-ChainLink-ff5263?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=10243b" /></a>
+  <a href="https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer"><img alt="TRAX" src="https://img.shields.io/badge/ROBOTICS-TRAX-58a6ff?style=for-the-badge&amp;logo=espressif&amp;logoColor=white&amp;labelColor=10243b" /></a>
   <a href="https://mnistdigitrecognizerr.streamlit.app/"><img alt="Live ML demo" src="https://img.shields.io/badge/LIVE-MNIST-79b8ff?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white&amp;labelColor=10243b" /></a>
   <a href="https://www.kaggle.com/code/mohamedezzat777/sar-keras-evaluation"><img alt="SAR research" src="https://img.shields.io/badge/RESEARCH-SAR-58a6ff?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white&amp;labelColor=10243b" /></a>
 </p>
@@ -20,13 +20,21 @@ I build software and intelligent systems across **embedded robotics, computer vi
 - **AI & computer vision:** image classification, semantic segmentation, model benchmarking and interactive inference.
 - **Software engineering:** responsive applications, REST APIs, database design and organization-scoped workflows.
 
+## <img src="assets/section-01.svg" alt="01 / Flagship project" width="720" />
+
 ### <a href="https://github.com/ChainLink-Security"><img src="https://avatars.githubusercontent.com/u/373639415?v=4" width="36" align="center" alt="ChainLink logo" /></a> ChainLink — Cybersecurity graduation project
 
 My team and I built ChainLink to help security analysts review connections between findings. A local AI model proposes links, and a rule-based checker tests those claims against the available evidence.
 
-[GitHub organization](https://github.com/ChainLink-Security) · [Live demo](https://mohamxd777.github.io/ChainLink/) · [Presentation](https://mohamxd777.github.io/ChainLink/Presentation/#1)
+`Python` · `Local LLM` · `Knowledge graph` · `Rule-based validation`
 
-## <img src="assets/section-01.svg" alt="01 / Flagship project" width="720" />
+[**GitHub organization**](https://github.com/ChainLink-Security) · [Live demo](https://mohamxd777.github.io/ChainLink/) · [Presentation](https://mohamxd777.github.io/ChainLink/Presentation/#1)
+
+## <img src="assets/section-02.svg" alt="02 / Selected work" width="720" />
+
+<table>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🤖 TRAX — Transformable Adaptive Robotic eXplorer
 
@@ -34,11 +42,10 @@ A hybrid wheeled-and-legged robot controlled through a browser on a computer or 
 
 `ESP32-CAM` · `C++` · `Arduino` · `Node.js` · `Embedded systems`
 
-[**Explore TRAX**](https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer) · [Technical documentation](https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer/blob/main/TRAX_Technical_Documentation.pdf)
+[Repository](https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer) · [Technical documentation](https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer/blob/main/TRAX_Technical_Documentation.pdf)
 
-## <img src="assets/section-02.svg" alt="02 / Selected work" width="720" />
-
-<table>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
