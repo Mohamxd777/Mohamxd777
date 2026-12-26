@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ChainLink-Security"><img alt="ChainLink Security" src="https://img.shields.io/badge/SECURITY-ChainLink-ff5263?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=10243b" /></a>
   <a href="https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer"><img alt="TRAX" src="https://img.shields.io/badge/FEATURED-TRAX-58a6ff?style=for-the-badge&amp;logo=espressif&amp;logoColor=white&amp;labelColor=10243b" /></a>
   <a href="https://mnistdigitrecognizerr.streamlit.app/"><img alt="Live ML demo" src="https://img.shields.io/badge/LIVE-MNIST-79b8ff?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white&amp;labelColor=10243b" /></a>
   <a href="https://www.kaggle.com/code/mohamedezzat777/sar-keras-evaluation"><img alt="SAR research" src="https://img.shields.io/badge/RESEARCH-SAR-58a6ff?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white&amp;labelColor=10243b" /></a>
@@ -18,6 +19,12 @@ I build software and intelligent systems across **embedded robotics, computer vi
 - **Robotics & embedded systems:** ESP32-CAM firmware, motion control, camera streaming, browser-based control and servo calibration.
 - **AI & computer vision:** image classification, semantic segmentation, model benchmarking and interactive inference.
 - **Software engineering:** responsive applications, REST APIs, database design and organization-scoped workflows.
+
+### <a href="https://github.com/ChainLink-Security"><img src="https://avatars.githubusercontent.com/u/373639415?v=4" width="36" align="center" alt="ChainLink logo" /></a> ChainLink — Cybersecurity graduation project
+
+My team and I built ChainLink to help security analysts review connections between findings. A local AI model proposes links, and a rule-based checker tests those claims against the available evidence.
+
+[GitHub organization](https://github.com/ChainLink-Security) · [Live demo](https://mohamxd777.github.io/ChainLink/) · [Presentation](https://mohamxd777.github.io/ChainLink/Presentation/#1)
 
 ## <img src="assets/section-01.svg" alt="01 / Flagship project" width="720" />
 
